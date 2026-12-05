@@ -1,0 +1,16 @@
+OpenCV 4.10.0 | threads 4 | temp 55.5 C | throttled 0x0
+Capturing frames, look at the camera...
+
+detector     size | det mean    p95 | rec  rec mean    p95 | faces         best match
+fp32   640x480  |   110.8   196.5 | fp32   118.7   197.2 |     7      Unknown 0.320
+fp32   640x480  |   142.4   200.2 | int8   164.7   174.3 |     7      Unknown 0.285
+fp32   320x240  |    32.1    46.2 | fp32    99.6   166.6 |   100      Unknown 0.313
+fp32   320x240  |    25.9    39.1 | int8   102.2   142.8 |   100      Unknown 0.300
+int8   640x480  |    79.8    85.8 | fp32    86.1    67.1 |     6      Unknown 0.318
+int8   640x480  |    80.9    95.4 | int8    98.9   105.8 |     6      Unknown 0.282
+int8   320x240  |    22.6    25.0 | fp32    70.4    79.0 |   100      Unknown 0.320
+int8   320x240  |    23.5    32.6 | int8   101.2   137.8 |   100      Unknown 0.303
+
+SFace fp32 vs int8 embedding cosine sim: mean 0.9698, min 0.9659  (>0.98 = no need to re-enroll)
+
+end temp 74.0 C | throttled 0x0
