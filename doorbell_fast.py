@@ -7,11 +7,11 @@ Changes vs doorbell_app.py:
      so SFace still aligns on the full-res face.
   3. SFace is skipped once a visit is logged (the old loop re-embedded every frame).
   4. Idle mode: after 2 s with no face, only detect every Nth frame.
-  5. Optional int8 models (--int8) and on-screen FPS / ms per stage.
+  5. Optional int8 models (--det-int8, --rec-int8) and on-screen FPS / ms per stage.
   6. --stats writes per-frame timings to logs/timing.csv for the report.
 
     python3 doorbell_fast.py                # optimized, fp32 models
-    python3 doorbell_fast.py --int8         # optimized + int8 models
+    python3 doorbell_fast.py --det-int8     # optimized + int8 detector (what we demo)
     python3 doorbell_fast.py --det-width 640 --idle-skip 1   # roughly the old behavior
 """
 import argparse

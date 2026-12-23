@@ -60,7 +60,7 @@ We also tested int8 SFace, but it wasn't faster on the Pi and its embeddings dri
 |---|---|---|
 | Time per frame | 114.7 ms | 27.0 ms (4.2x faster) |
 | Face detection | 98.2 ms | 26.2 ms |
-| Frame rate | ~9 FPS | ~30 FPS (camera max) |
+| Frame rate | 8.7 FPS | 27.3 FPS (camera max is 30) |
 | Detector model size | 228 KB | 99 KB |
 | Similarity for same person | 0.832 | 0.832 |
 
