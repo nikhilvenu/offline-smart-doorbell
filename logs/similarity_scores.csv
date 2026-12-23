@@ -1,0 +1,11 @@
+type,similarity,source
+genuine,0.7342,logged visit
+genuine,0.7495,logged visit
+genuine,0.8321,logged visit (baseline timing run)
+genuine,0.8323,logged visit (optimized timing run)
+genuine,0.753,logged visit (optimized)
+impostor,0.3344,logged visit (Unknown)
+impostor,0.320,bench.py average (fp32 YuNet 640x480 + fp32 SFace)
+impostor,0.313,bench.py average (fp32 YuNet 320x240 + fp32 SFace)
+impostor,0.318,bench.py average (int8 YuNet 640x480 + fp32 SFace)
+impostor,0.320,bench.py average (int8 YuNet 320x240 + fp32 SFace)

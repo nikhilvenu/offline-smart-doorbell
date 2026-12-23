@@ -30,7 +30,8 @@ Software: Python, OpenCV 4.10 (DNN module), Picamera2, NumPy. Models are ONNX fi
 - `bench.py`: benchmarks fp32 vs int8 models at different detection sizes
 - `detect_faces.py`: detection-only test script
 - `models/`: YuNet and SFace models (fp32 and int8)
-- `logs/`: benchmark and timing results
+- `make_figures.py`: makes the graphs in our report from the files in `logs/`
+- `logs/`: benchmark, timing, and similarity score results
 
 Face embeddings and the visitor log stay on the Pi and are not in this repo.
 
